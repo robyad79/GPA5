@@ -2,7 +2,7 @@
 <manifest xmlns:android="http://android.com"
     xmlns:tools="http://android.com">
 
-    <!-- ইন্টারনেট ও ফোরগ্রাউন্ড সার্ভিস -->
+    <!-- ইন্টারনেট ও ব্যাকগ্রাউন্ড সার্ভিস -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
